@@ -16,4 +16,5 @@ To avoid reinventing wheels, please add a link to the plugins to the following l
 * [vim-textobj-syntax](https://github.com/kana/vim-textobj-syntax) by [kana](https://github.com/kana)
 * [vim-textobj-user](https://github.com/kana/vim-textobj-user) by [kana](https://github.com/kana)
 * [vim-textobj-php](https://github.com/akiyan/vim-textobj-php) by [akiyan](https://github.com/akiyan)
+* [vim-textobj-rubyblock](https://github.com/nelstrom/vim-textobj-rubyblock) by [nelstrom](https://github.com/nelstrom)
 * ... (← add your own text objects here!)
