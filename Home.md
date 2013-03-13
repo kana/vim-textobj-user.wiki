@@ -1,31 +1,38 @@
-Welcome to the vim-textobj-user wiki!
+[vim-textobj-user](https://github.com/kana/vim-textobj-user) is a library plugin for [Vim](http://www.vim.org/) to define *your own [text objects](http://vimdoc.sourceforge.net/htmldoc/motion.html#text-objects)* without handling many edge cases and complex stuffs.
 
-vim-textobj-user is a library plugin for [Vim](http://www.vim.org/) to define *your own* [text objects](http://vimdoc.sourceforge.net/htmldoc/motion.html#text-objects) without handling many edge cases and complex stuffs.
+To avoid reinventing wheels, please add links to plugins to the following tables when you write your own text objects or find text objects written by somebody:
 
-To avoid reinventing wheels, please add links to plugins to the following list when you write your own text objects or find text objects written by somebody:
 
-* [vim-textobj-between](https://github.com/thinca/vim-textobj-between) by [thinca](https://github.com/thinca)
-* [vim-textobj-continuous-line](https://github.com/rhysd/vim-textobj-continuous-line) by [rhysde](https://github.com/rhysde)
-* [vim-textobj-datetime](https://github.com/kana/vim-textobj-datetime) by [kana](https://github.com/kana)
-* [vim-textobj-diff](https://github.com/kana/vim-textobj-diff) by [kana](https://github.com/kana)
-* [vim-textobj-entire](https://github.com/kana/vim-textobj-entire) by [kana](https://github.com/kana)
-* [vim-textobj-fold](https://github.com/kana/vim-textobj-fold) by [kana](https://github.com/kana)
-* [vim-textobj-function](https://github.com/kana/vim-textobj-function) by [kana](https://github.com/kana)
-* [vim-textobj-gitgutter](https://github.com/gilligan/textobj-gitgutter) by [gilligan](https://github.com/gilligan)
-* [vim-textobj-indblock](https://github.com/glts/vim-textobj-indblock) by [glts](https://github.com/glts)
-* [vim-textobj-indent](https://github.com/kana/vim-textobj-indent) by [kana](https://github.com/kana)
-* [vim-textobj-jabraces](https://github.com/kana/vim-textobj-jabraces) by [kana](https://github.com/kana)
-* [vim-textobj-lastpat](https://github.com/kana/vim-textobj-lastpat) by [kana](https://github.com/kana)
-* [vim-textobj-latex](https://github.com/rbonvall/vim-textobj-latex) by [rbonvall](https://github.com/rbonvall)
-* [vim-textobj-line](https://github.com/kana/vim-textobj-line) by [kana](https://github.com/kana)
-* [vim-textobj-parameter](https://github.com/sgur/vim-textobj-parameter) by [sgur](https://github.com/sgur)
-* [vim-textobj-php](https://github.com/akiyan/vim-textobj-php) by [akiyan](https://github.com/akiyan)
-* [vim-textobj-rubyblock](https://github.com/nelstrom/vim-textobj-rubyblock) by [nelstrom](https://github.com/nelstrom)
-* [vim-textobj-sigil](https://github.com/vimtaku/vim-textobj-sigil) by [vimtaku](https://github.com/vimtaku)
-* [vim-textobj-space](https://github.com/saihoooooooo/vim-textobj-space) by [saihoooooooo](https://github.com/saihoooooooo)
-* [vim-textobj-syntax](https://github.com/kana/vim-textobj-syntax) by [kana](https://github.com/kana)
-* [vim-textobj-underscore](https://github.com/lucapette/vim-textobj-underscore) by [lucapette](https://github.com/lucapette)
-* [vim-textobj-url](https://github.com/mattn/vim-textobj-url) by [mattn](https://github.com/mattn)
-* [vim-textobj-user](https://github.com/kana/vim-textobj-user) by [kana](https://github.com/kana)
-* [vim-textobj-word-column](https://github.com/coderifous/textobj-word-column.vim) by [coderifous](https://github.com/coderifous)
-* ... and more.
+## Generic purpose text objects
+
+| Plugin name                                                                         | Author                                            | Summary                                                                                                      |
+| ----------------------------------------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| [vim-textobj-between](https://github.com/thinca/vim-textobj-between)                | [thinca](https://github.com/thinca)               | `af{char}`/`if{char}` for a region between `{char}`s                                                         |
+| [vim-textobj-continuous-line](https://github.com/rhysd/vim-textobj-continuous-line) | [rhysde](https://github.com/rhysde)               | `av`/`iv` for lines continued by `\` in C++, sh, and others                                                  |
+| [vim-textobj-datetime](https://github.com/kana/vim-textobj-datetime)                | [kana](https://github.com/kana)                   | `ada`/`ida` and others for date and time such as `2013-03-13`, `19:51:45`, `2013-03-13T19:51:50`, and more   |
+| [vim-textobj-diff](https://github.com/kana/vim-textobj-diff)                        | [kana](https://github.com/kana)                   | `adh`/`idh` and others for various elements in diff(1) output                                                |
+| [vim-textobj-entire](https://github.com/kana/vim-textobj-entire)                    | [kana](https://github.com/kana)                   | `ae`/`ie` for the entire region of the current buffer                                                        |
+| [vim-textobj-fold](https://github.com/kana/vim-textobj-fold)                        | [kana](https://github.com/kana)                   | `az`/`iz` for a block of folded lines                                                                        |
+| [vim-textobj-function](https://github.com/kana/vim-textobj-function)                | [kana](https://github.com/kana)                   | `af`/`if` for a function / extensible for any language                                                       |
+| [vim-textobj-gitgutter](https://github.com/gilligan/textobj-gitgutter)              | [gilligan](https://github.com/gilligan)           | `ih` for a changed hunk marked by [vim-gitgutter](https://github.com/airblade/vim-gitgutter)                 |
+| [vim-textobj-indblock](https://github.com/glts/vim-textobj-indblock)                | [glts](https://github.com/glts)                   | `ao`/`io` for a block of indentation (i.e. spaces)                                                           |
+| [vim-textobj-indent](https://github.com/kana/vim-textobj-indent)                    | [kana](https://github.com/kana)                   | `ai`/`ii` for a block of similarly indented lines / `aI`/`iI` for a block of lines with the same indentation |
+| [vim-textobj-jabraces](https://github.com/kana/vim-textobj-jabraces)                | [kana](https://github.com/kana)                   | `aj{X}`/`ij{X}` for a block surrounded by various Japanese braces such as `「foo」` and `【bar】`            |
+| [vim-textobj-lastpat](https://github.com/kana/vim-textobj-lastpat)                  | [kana](https://github.com/kana)                   | `a/`/`i/` for a region matched to the last search pattern                                                    |
+| [vim-textobj-line](https://github.com/kana/vim-textobj-line)                        | [kana](https://github.com/kana)                   | `al`/`il` for the current line                                                                               |
+| [vim-textobj-parameter](https://github.com/sgur/vim-textobj-parameter)              | [sgur](https://github.com/sgur)                   | `a,`/`i,` for an argument to a function                                                                      |
+| [vim-textobj-space](https://github.com/saihoooooooo/vim-textobj-space)              | [saihoooooooo](https://github.com/saihoooooooo)   | `aS`/`iS` for a region filled with various space characters                                                  |
+| [vim-textobj-syntax](https://github.com/kana/vim-textobj-syntax)                    | [kana](https://github.com/kana)                   | `ay`/`iy` for a syntax-highlighted item                                                                      |
+| [vim-textobj-underscore](https://github.com/lucapette/vim-textobj-underscore)       | [lucapette](https://github.com/lucapette)         | `a_`/`i_` for a region between `_`s such as `bar` in `foo_bar_baz`                                           |
+| [vim-textobj-url](https://github.com/mattn/vim-textobj-url)                         | [mattn](https://github.com/mattn)                 | `au`/`iu` for a URL                                                                                          |
+| [vim-textobj-word-column](https://github.com/coderifous/textobj-word-column.vim)    | [coderifous](https://github.com/coderifous)       | `ac`/`ic` for a column based on a "word" / `aC`/`iC` for a column based on a "WORD"                          |
+
+
+## For specific languages
+
+| Plugin name                                                                         | Author                                            | Summary                                                                                                      |
+| ----------------------------------------------------------------------------------- | ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------ |
+| [vim-textobj-latex](https://github.com/rbonvall/vim-textobj-latex)                  | [rbonvall](https://github.com/rbonvall)           | For LaTeX: `a$`/`i$` for an `$equation$`, and more                                                           |
+| [vim-textobj-php](https://github.com/akiyan/vim-textobj-php)                        | [akiyan](https://github.com/akiyan)               | For PHP: `aP`/`iP` for a range between the PHP delimiters such as  `<?php` and `?>`                          |
+| [vim-textobj-rubyblock](https://github.com/nelstrom/vim-textobj-rubyblock)          | [nelstrom](https://github.com/nelstrom)           | For Ruby: `ar`/`ir` for a block                                                                              |
+| [vim-textobj-sigil](https://github.com/vimtaku/vim-textobj-sigil)                   | [vimtaku](https://github.com/vimtaku)             | For Perl: `ig` for a variable such as `$foo` / `ag` for a more complex expression                            |
