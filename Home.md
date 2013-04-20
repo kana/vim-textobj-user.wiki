@@ -25,7 +25,6 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 | [vim-textobj-syntax](https://github.com/kana/vim-textobj-syntax)                    | [kana](https://github.com/kana)                   | `ay`/`iy` for a syntax-highlighted item                                                                              |
 | [vim-textobj-underscore](https://github.com/lucapette/vim-textobj-underscore)       | [lucapette](https://github.com/lucapette)         | `a_`/`i_` for a region between `_`s such as `bar` in `foo_bar_baz`                                                   |
 | [vim-textobj-url](https://github.com/mattn/vim-textobj-url)                         | [mattn](https://github.com/mattn)                 | `au`/`iu` for a URL                                                                                                  |
-| [vim-textobj-word-column](https://github.com/coderifous/textobj-word-column.vim)    | [coderifous](https://github.com/coderifous)       | `ac`/`ic` for a column based on a "word" / `aC`/`iC` for a column based on a "WORD" _(doesn't use vim-textobj-user)_ |
 
 
 ## For specific languages
