@@ -27,7 +27,7 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 | [vim-textobj-underscore](https://github.com/lucapette/vim-textobj-underscore)       | [lucapette](https://github.com/lucapette)         | `a_`/`i_` for a region between `_`s such as `bar` in `foo_bar_baz`                                                   |
 | [vim-textobj-url](https://github.com/mattn/vim-textobj-url)                         | [mattn](https://github.com/mattn)                 | `au`/`iu` for a URL                                                                                                  |
 | [vim-textobj-variable-segment](https://github.com/Julian/vim-textobj-variable-segment) | [Julian](https://github.com/Julian)                | `av`/`iv` for a region between either `_`s *or* camelCaseVariables
-|
+
 
 ## For specific languages
 
@@ -38,4 +38,3 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 | [vim-textobj-python](https://github.com/bps/vim-textobj-python)                     | [bps](https://github.com/bps)                     | For Python: `af`/`if` for a function, `ac`/`ic` for a class                                                          |
 | [vim-textobj-rubyblock](https://github.com/nelstrom/vim-textobj-rubyblock)          | [nelstrom](https://github.com/nelstrom)           | For Ruby: `ar`/`ir` for a block                                                                                      |
 | [vim-textobj-sigil](https://github.com/vimtaku/vim-textobj-sigil)                   | [vimtaku](https://github.com/vimtaku)             | For Perl: `ig` for a variable such as `$foo` / `ag` for a more complex expression                                    |
-
