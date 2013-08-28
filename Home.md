@@ -27,6 +27,8 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 | [vim-textobj-underscore](https://github.com/lucapette/vim-textobj-underscore)          | [lucapette](https://github.com/lucapette)         | `a_`/`i_` for a region between `_`s such as `bar` in `foo_bar_baz`                                                |
 | [vim-textobj-url](https://github.com/mattn/vim-textobj-url)                            | [mattn](https://github.com/mattn)                 | `au`/`iu` for a URL                                                                                               |
 | [vim-textobj-variable-segment](https://github.com/Julian/vim-textobj-variable-segment) | [Julian](https://github.com/Julian)               | `av`/`iv` for a region between either `_`s *or* camelCaseVariables                                                |
+| [vim-textobj-signify-hunk](https://github.com/killphi/vim-textobj-signify-hunk)                 | [killphi](https://github.com/killphi)           | `ih` for a changed hunk marked by [vim-signify](https://github.com/mhinz/vim-signify) (fork from [vim-textobj-gitgutter](https://github.com/gilligan/textobj-gitgutter))                       |
+
 
 
 ## For specific languages
