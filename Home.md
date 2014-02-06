@@ -23,6 +23,7 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 | [vim-textobj-lastpat](https://github.com/kana/vim-textobj-lastpat)                     | [kana](https://github.com/kana)                   | `a/`/`i/` for a region matched to the last search pattern                                                         |
 | [vim-textobj-line](https://github.com/kana/vim-textobj-line)                           | [kana](https://github.com/kana)                   | `al`/`il` for the current line                                                                                    |
 | [vim-textobj-parameter](https://github.com/sgur/vim-textobj-parameter)                 | [sgur](https://github.com/sgur)                   | `a,`/`i,` for an argument to a function                                                                           |
+| [vim-textobj-sentence](https://github.com/reedes/vim-textobj-sentence) | [reedes](https://github.com/reedes)               | `as`/`is` for a sentence of prose (overrides hard-coded native object & motion)
 | [vim-textobj-signify-hunk](https://github.com/killphi/vim-textobj-signify-hunk)        | [killphi](https://github.com/killphi)             | `ih` for a changed hunk marked by [vim-signify](https://github.com/mhinz/vim-signify) (fork from [vim-textobj-gitgutter](https://github.com/gilligan/textobj-gitgutter)) |
 | [vim-textobj-space](https://github.com/saihoooooooo/vim-textobj-space)                 | [saihoooooooo](https://github.com/saihoooooooo)   | `aS`/`iS` for a region filled with various space characters                                                       |
 | [vim-textobj-syntax](https://github.com/kana/vim-textobj-syntax)                       | [kana](https://github.com/kana)                   | `ay`/`iy` for a syntax-highlighted item                                                                           |
@@ -30,7 +31,6 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 | [vim-textobj-uri](https://github.com/jceb/vim-textobj-uri)                             | [jceb](https://github.com/jceb)                   | `au`/`iu` for a URI, also includes URI handlers and is easy to extend                                             |
 | [vim-textobj-url](https://github.com/mattn/vim-textobj-url)                            | [mattn](https://github.com/mattn)                 | `au`/`iu` for a URL                                                                                               |
 | [vim-textobj-variable-segment](https://github.com/Julian/vim-textobj-variable-segment) | [Julian](https://github.com/Julian)               | `av`/`iv` for a region between either `_`s *or* camelCaseVariables                                                |
-| [vim-textobj-sentence](https://github.com/reedes/vim-textobj-sentence) | [reedes](https://github.com/reedes)               | `as`/`is` for a sentence of prose (overrides hard-coded native object & motion)
 
 
 ## For specific languages
