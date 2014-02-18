@@ -38,7 +38,7 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 
 | Plugin name                                                                         | Author                                            | Summary                                                                                                              |
 | ----------------------------------------------------------------------------------- | ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| [vim-textobj-help](https://github.com/kana/vim-textobj-help)                        | [kana](https://github.com/kana)                   | For Vim `:help` documents: `|link|` and `'option'`
+| [vim-textobj-help](https://github.com/kana/vim-textobj-help)                        | [kana](https://github.com/kana)                   | For Vim `:help` documents
 | [vim-textobj-latex](https://github.com/rbonvall/vim-textobj-latex)                  | [rbonvall](https://github.com/rbonvall)           | For LaTeX: `a$`/`i$` for an `$equation$`, and more                                                                   |
 | [vim-textobj-php](https://github.com/akiyan/vim-textobj-php)                        | [akiyan](https://github.com/akiyan)               | For PHP: `aP`/`iP` for a range between the PHP delimiters such as  `<?php` and `?>`                                  |
 | [vim-textobj-python](https://github.com/bps/vim-textobj-python)                     | [bps](https://github.com/bps)                     | For Python: `af`/`if` for a function, `ac`/`ic` for a class                                                          |
