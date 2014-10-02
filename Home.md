@@ -36,7 +36,7 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 | [vim-textobj-url](https://github.com/mattn/vim-textobj-url)                            | [mattn](https://github.com/mattn)                 | `au`/`iu` for a URL                                                                                               |
 | [vim-textobj-variable-segment](https://github.com/Julian/vim-textobj-variable-segment) | [Julian](https://github.com/Julian)               | `av`/`iv` for a region between either `_`s *or* camelCaseVariables                                                |
 | [vim-textobj-xmlattr](https://github.com/whatyouhide/vim-textobj-xmlattr)              | [whatyouhide](https://github.com/whatyouhide)          | `ax`/`ix` for XML/HTML attributes                                                |
-| [vim-textobj-path](https://github.com/paulhybryant/vim-textobj-path)              | [paulhybryant](https://github.com/paulhybryant)          | `ap`/`ip` for next file path, `aP`/`iP` for the previous file path             |
+| [vim-textobj-path](https://github.com/paulhybryant/vim-textobj-path)              | [paulhybryant](https://github.com/paulhybryant)          | `ap`/`ip` for next file path (w/o basename), `aP`/`iP` for the previous file path (w/o basename)             |
 
 
 ## For specific languages
