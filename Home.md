@@ -37,6 +37,7 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 | [vim-textobj-variable-segment](https://github.com/Julian/vim-textobj-variable-segment) | [Julian](https://github.com/Julian)               | `av`/`iv` for a region between either `_`s *or* camelCaseVariables                                                |
 | [vim-textobj-xmlattr](https://github.com/whatyouhide/vim-textobj-xmlattr)              | [whatyouhide](https://github.com/whatyouhide)          | `ax`/`ix` for XML/HTML attributes                                                |
 | [vim-textobj-path](https://github.com/paulhybryant/vim-textobj-path)              | [paulhybryant](https://github.com/paulhybryant)          | `ap`/`ip` for next file path (w/o basename), `aP`/`iP` for the previous file path (w/o basename)             |
+| [vim-textobj-pastedtext](https://github.com/saaguero/vim-textobj-pastedtext)              | [saaguero](https://github.com/saaguero)          | `gb` for last pasted text             |
 
 
 ## For specific languages
