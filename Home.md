@@ -3,7 +3,7 @@
 To avoid reinventing wheels, please add links to plugins to the following tables when you write your own text objects or find text objects written by somebody:
 
 
-## Generic purpose text objects
+## General purpose text objects
 
 | Plugin name                                                                            | Author                                            | Summary                                                                                                           |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
