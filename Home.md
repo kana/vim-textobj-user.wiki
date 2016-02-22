@@ -44,6 +44,7 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 
 | Plugin name                                                                         | Author                                            | Summary                                                                                                              |
 | ----------------------------------------------------------------------------------- | ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
+| [vim-textobj-css](https://github.com/jasonlong/vim-textobj-css)              | [jasonlong](https://github.com/jasonlong)               | For CSS, Sass, Less, etc.: `ic` / `ac`|
 | [vim-textobj-haskell](https://github.com/gilligan/vim-textobj-haskell)              | [gilligan](https://github.com/gilligan)               | For Haskell: `ih` for a function                                                                                            |
 | [vim-textobj-help](https://github.com/kana/vim-textobj-help)                        | [kana](https://github.com/kana)                   | For Vim `:help` documents                                                                                            |
 | [vim-textobj-latex](https://github.com/rbonvall/vim-textobj-latex)                  | [rbonvall](https://github.com/rbonvall)           | For LaTeX: `a$`/`i$` for an `$equation$`, and more                                                                   |
