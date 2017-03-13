@@ -47,7 +47,7 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 
 | Plugin name                                                                         | Author                                            | Summary                                                                                                              |
 | ----------------------------------------------------------------------------------- | ------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------- |
-| [vim-textobj-blade-directive](https://github.com/adriaanzon/vim-textobj-blade-directive)| [adriaanzon](https://github.com/adriaanzon)   | For Laravel Blade: `id` for directives                                                                               |
+| [vim-textobj-blade-directive](https://github.com/adriaanzon/vim-textobj-blade-directive)| [adriaanzon](https://github.com/adriaanzon)   | For Laravel Blade: `ad` / `id` for directives                                                                        |
 | [vim-textobj-clang](https://github.com/libclang-vim/vim-textobj-clang)              | [libclang-vim](https://github.com/libclang-vim)               | For  C and C++ blocks, etc.: `i;f` / `a;c`|
 | [vim-textobj-css](https://github.com/jasonlong/vim-textobj-css)              | [jasonlong](https://github.com/jasonlong)               | For CSS, Sass, Less, etc.: `ic` / `ac`|
 | [vim-textobj-elixir](https://github.com/andyl/vim-textobj-elixir)                   | [andyl](https://github.com/andyl)                  | `ae / ie` for Elixir blocks |
