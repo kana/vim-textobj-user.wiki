@@ -49,7 +49,7 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 | [vim-textobj-variable-segment](https://github.com/Julian/vim-textobj-variable-segment) | [Julian](https://github.com/Julian)               | `av`/`iv` for a region between either `_`s *or* camelCaseVariables                                                |
 | [vim-textobj-word-column](https://github.com/idbrii/textobj-word-column.vim/)              | [idbrii](https://github.com/idbrii)     | `ac`/`ic`/`aC`/`iC` for columns of text defined by word or WORD                                                   |
 | [vim-textobj-xmlattr](https://github.com/whatyouhide/vim-textobj-xmlattr)              | [whatyouhide](https://github.com/whatyouhide)     | `ax`/`ix` for XML/HTML attributes                                                                                 |
-| [vim-textobj-curly](https://git.telemachus.me/vim-textobj-curly/about) | [telemachus](https://git.telemachus.me) | `ic`/`ac`/`iC`/`aC` and movements for text inside of “curly quotes” or ‘curly quotes’ |
+| [vim-textobj-curly](https://git.telemachus.me/vim-textobj-curly/about) | [telemachus](https://git.telemachus.me) | `ic`/`ac`/`iC`/`aC` and movements for text inside of “curly quotes” and ‘curly quotes’ |
 
 ## For specific languages
 
