@@ -51,6 +51,7 @@ To avoid reinventing wheels, please add links to plugins to the following tables
 | [vim-textobj-word-column](https://github.com/idbrii/textobj-word-column.vim/)              | [idbrii](https://github.com/idbrii)     | `ac`/`ic`/`aC`/`iC` for columns of text defined by word or WORD                                                   |
 | [vim-textobj-xmlattr](https://github.com/whatyouhide/vim-textobj-xmlattr)              | [whatyouhide](https://github.com/whatyouhide)     | `ax`/`ix` for XML/HTML attributes                                                                                 |
 | [vim-textobj-curly](https://git.telemachus.me/vim-textobj-curly/about) | [telemachus](https://git.telemachus.me) | `ic`/`ac`/`iC`/`aC` and movements for text inside of “curly quotes” and ‘curly quotes’ |
+| [vim-textobj-restful-request](https://github.com/xbot/vim-textobj-restful-request) | [xbot](https://github.com/xbot) | `ir`/`ar` for restful requests written in rest.nvim format and key mappings for navigation to the previous or next request. |
 
 ## For specific languages
 
